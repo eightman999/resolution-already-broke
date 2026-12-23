@@ -1,6 +1,6 @@
 import os
 
-TEXT = "I resolved to quit snacking after midnight, so now I eat the chips at 11:58 and call it scheduling."
+TEXT = "My resolution was no phone in bed, so I moved the bed next to the charger and now we all sleep plugged in together."
 
 
 def main():
